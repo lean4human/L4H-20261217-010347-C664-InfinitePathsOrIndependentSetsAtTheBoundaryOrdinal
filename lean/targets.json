@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010347-C664-InfinitePathsOrIndependentSetsAtTheBoundaryOrdinal",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "050bf2b9e921b580a573a025d89791663301830abe7bee9e60a9afc7a0acbe91",
+      "source": {
+        "revision": "ff38670549f2579d244abfa48204dfe4bf644e5d",
+        "path": "README.md",
+        "sha256": "e7853d72bd84aed96b262152d2e3558573e15ed70b27fbff84eaf9a98dcea715",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal",
+          "Eric Charles Milner"
+        ],
+        "locator": "Erdős (1981), Section VII, first problem, PDF page 14, sentence beginning “but we expect that the result remains true”. Erdős (1982), Problem 42, page 76, PDF page 18, separate 250-dollar question.",
+        "prior_credit": "Erdős, Hajnal, and Milner proved the dichotomy for limit ordinals below this boundary. Erdős singled out the boundary in 1981 and offered a separate prize for it in 1982."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $\\alpha=\\omega_1^{\\omega+2}$. Does every simple graph $G$ with vertex set $\\alpha$ contain at least one of the following?\n\n- A one-way infinite simple path, given by an injective sequence $f\\colon\\mathbb{N}\\to\\alpha$ such that $f(n)$ and $f(n+1)$ are adjacent for every $n\\in\\mathbb{N}$.\n- An independent set $S\\subseteq\\alpha$ of order type $\\alpha$. Any two distinct vertices of $S$ are nonadjacent.",
+          "title": "The Erdős–Hajnal–Milner boundary conjecture on infinite paths and independent sets (Erdős Problem 601)",
+          "value": "The formal target isolates the first limit ordinal beyond the range of the Erdős–Hajnal–Milner theorem. It makes both alternatives precise and permits a proof of the conjecture or a counterexample at that exact ordinal."
+        },
+        "zh": {
+          "statement": "设 $\\alpha=\\omega_1^{\\omega+2}$。顶点集为 $\\alpha$ 的每个简单图 $G$ 是否都至少含有以下两者之一？\n\n- 一条单向无限简单路径，即一个单射序列 $f\\colon\\mathbb{N}\\to\\alpha$，使得对每个 $n\\in\\mathbb{N}$，顶点 $f(n)$ 与 $f(n+1)$ 相邻。\n- 一个序型为 $\\alpha$ 的独立集 $S\\subseteq\\alpha$，其中任意两个不同顶点均不相邻。",
+          "title": "Erdős–Hajnal–Milner 关于无限路径与独立集的边界猜想（Erdős 问题 601）",
+          "value": "形式化目标锁定 Erdős–Hajnal–Milner 定理适用范围之外的第一个极限序数。两种结论均有明确的定义，可以在这个确切的序数上证明猜想或给出反例。"
+        }
+      }
+    }
+  }
 }
